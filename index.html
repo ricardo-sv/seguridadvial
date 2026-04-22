@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seguridad Vial</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(120deg, #74ebd5, #acb6e5);
+}
+
+/* HEADER */
+header {
+  background: #1e272e;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* NAV */
+nav {
+  background: #2f3640;
+  padding: 12px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00cec9;
+}
+
+/* SECCIONES */
+section {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* TITULOS */
+h2 {
+  color: #2d3436;
+}
+
+/* CARDS */
+.card {
+  background: #f1f2f6;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 10px 0;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* USUARIOS GRID */
+.usuarios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+/* FOOTER */
+footer {
+  background: #1e272e;
+  color: white;
+  text-align: center;
+  padding: 12px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>🚦 Seguridad Vial</h1>
+  <p>Conoce cómo cuidar tu vida y la de los demás en la vía</p>
+</header>
+
+<nav>
+  <a href="#concepto">Concepto</a>
+  <a href="#importancia">Importancia</a>
+  <a href="#senales">Señales</a>
+  <a href="#reglamento">Reglamento</a>
+  <a href="#usuarios">Usuarios</a>
+</nav>
+
+<section id="concepto">
+  <h2>📘 Concepto</h2>
+  <p>La seguridad vial es el conjunto de normas, reglas y acciones que tienen como objetivo prevenir accidentes de tránsito y proteger la vida de todos los usuarios 🚗🚶🚴.</p>
+  <p>Incluye la educación vial, el respeto a las señales de tránsito y la responsabilidad de cada persona al usar la vía pública.</p>
+  <p>También busca crear conciencia sobre los riesgos al conducir o transitar sin precaución ⚠️.</p>
+  <ul>
+    <li>📚 Educación vial desde temprana edad</li>
+    <li>🚦 Uso correcto de señales</li>
+    <li>🛑 Respeto a normas</li>
+    <li>🤝 Responsabilidad compartida</li>
+  </ul>
+</section>
+
+<section id="importancia">
+  <h2>⚠️ Importancia</h2>
+  <div class="card">🚗 Reduce accidentes de tránsito y choques</div>
+  <div class="card">👨‍👩‍👧 Protege la vida de conductores y peatones</div>
+  <div class="card">🚦 Mantiene el orden en calles y carreteras</div>
+  <div class="card">🏥 Disminuye lesiones y muertes</div>
+  <div class="card">💰 Evita gastos económicos por daños</div>
+  <div class="card">🌎 Promueve una mejor convivencia social</div>
+
+  <p>La seguridad vial es importante porque cada año ocurren miles de accidentes que podrían evitarse si se respetaran las normas 🚨.</p>
+</section>
+
+<section id="senales">
+  <h2>🚧 Señalamientos</h2>
+
+  <div class="card">
+    ⚠️ <b>Preventivas</b> → alertan sobre posibles peligros como curvas, obras o cruces
+    <p>Ejemplo: curva peligrosa ⚠️</p>
+  </div>
+
+  <div class="card">
+    ⛔ <b>Restrictivas</b> → indican prohibiciones o límites
+    <p>Ejemplo: no estacionarse 🚫</p>
+  </div>
+
+  <div class="card">
+    ℹ️ <b>Informativas</b> → brindan orientación o servicios
+    <p>Ejemplo: hospital 🏥 o gasolinera ⛽</p>
+  </div>
+
+  <div class="card">
+    🚦 <b>Semáforos</b> → regulan el paso
+    <ul>
+      <li>🟢 Verde: avanzar</li>
+      <li>🟡 Amarillo: precaución</li>
+      <li>🔴 Rojo: detenerse</li>
+    </ul>
+  </div>
+
+  <p>Las señales son fundamentales porque ayudan a prevenir accidentes y organizan el tránsito 🚗.</p>
+</section>
+
+<section id="reglamento">
+  <h2>📜 Reglamento</h2>
+
+  <div class="card">📵 No usar celular mientras conduces</div>
+  <div class="card">🪑 Usar cinturón de seguridad siempre</div>
+  <div class="card">🍺❌ No manejar bajo efectos del alcohol</div>
+  <div class="card">🚦 Respetar semáforos y señales</div>
+  <div class="card">📉 Respetar límites de velocidad</div>
+  <div class="card">🪖 Usar casco en motocicleta</div>
+  <div class="card">🚸 Dar preferencia a peatones</div>
+
+  <p>El reglamento vial es obligatorio y su incumplimiento puede causar multas, accidentes o incluso la pérdida de vidas 🚨.</p>
+</section>
+
+<section id="usuarios">
+  <h2>👥 Usuarios de la vía</h2>
+
+  <div class="usuarios">
+
+    <div class="card">
+      <h3>🚶 Peatones</h3>
+      <p>Son las personas que caminan por la vía pública.</p>
+      <ul>
+        <li>🚦 Cruzar en pasos peatonales</li>
+        <li>👀 Mirar ambos lados</li>
+        <li>📵 No usar celular al cruzar</li>
+        <li>🌙 Usar ropa visible de noche</li>
+        <li>🚸 Respetar señales</li>
+      </ul>
+      <p><b>Ejemplo:</b> Cruzar por la cebra evita atropellamientos.</p>
+    </div>
+
+    <div class="card">
+      <h3>🚴 Ciclistas</h3>
+      <p>Usuarios que se transportan en bicicleta.</p>
+      <ul>
+        <li>🪖 Usar casco</li>
+        <li>💡 Llevar luces</li>
+        <li>➡️ Señalar giros</li>
+        <li>🚦 Respetar señales</li>
+        <li>🛣️ Usar ciclovías</li>
+      </ul>
+      <p><b>Ejemplo:</b> Usar casco puede salvar la vida en un accidente.</p>
+    </div>
+
+    <div class="card">
+      <h3>🚗 Conductores</h3>
+      <p>Personas que manejan vehículos.</p>
+      <ul>
+        <li>📉 Respetar velocidad</li>
+        <li>📵 No usar celular</li>
+        <li>🪑 Usar cinturón</li>
+        <li>🚶 Respetar peatones</li>
+        <li>🍺❌ No alcohol</li>
+        <li>🛑 Respetar altos</li>
+      </ul>
+      <p><b>Ejemplo:</b> Respetar el alto evita choques graves.</p>
+    </div>
+
+    <div class="card">
+      <h3>🚌 Transporte público</h3>
+      <p>Incluye autobuses, taxis y combis.</p>
+      <ul>
+        <li>🚏 Respetar paradas</li>
+        <li>👥 Subir con orden</li>
+        <li>🚦 Seguir reglas</li>
+        <li>⚠️ No ir sobrecargado</li>
+      </ul>
+      <p><b>Ejemplo:</b> Esperar a que el vehículo se detenga evita caídas.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  <p>Proyecto escolar 🚦 Seguridad Vial</p>
+</footer>
+
+</body>
+</html>
